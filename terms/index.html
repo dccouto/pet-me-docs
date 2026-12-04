@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Termos de Uso — Pet Me</title>
+  <meta name="description" content="Termos de Uso do Pet Me. App offline-first para tutores, Premium via Play Billing/RevenueCat, anúncios AdMob no plano gratuito." />
+  <style>
+    :root { --bg:#f6f8fb; --text:#132033; --muted:#4a5b70; --accent:#2a6f97; --line:#d7e0ea; }
+    body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width:760px; margin:0 auto; padding:2.5rem 1.25rem 4rem; }
+    h1,h2 { line-height:1.25; }
+    h2 { margin-top:2rem; font-size:1.2rem; }
+    p,li { color:var(--muted); }
+    a { color:var(--accent); }
+    .meta { font-size:0.9rem; color:var(--muted); }
+    .lang { display:flex; gap:0.5rem; flex-wrap:wrap; margin:0 0 1.25rem; }
+    .lang button {
+      border:1px solid var(--line); background:#fff; color:var(--text);
+      border-radius:999px; padding:0.35rem 0.85rem; cursor:pointer; font:inherit;
+    }
+    .lang button[aria-pressed="true"] { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .panel[hidden] { display:none; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="meta"><a href="../">← Pet Me</a></p>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" id="btn-pt" aria-pressed="true">Português</button>
+      <button type="button" id="btn-en" aria-pressed="false">English</button>
+    </div>
+
+    <div id="panel-pt" class="panel" lang="pt-BR">
+      <h1>Termos de Uso</h1>
+      <p class="meta">Última atualização: 4 de dezembro de 2026</p>
+
+      <p>Ao usar o <strong>Pet Me</strong> (“App”), desenvolvido por <strong>Diego Couto</strong> (<a href="https://github.com/dccouto">dccouto</a>), você concorda com estes Termos. Se não concordar, não utilize o App.</p>
+
+      <h2>1. Descrição do serviço</h2>
+      <p>O App ajuda tutores a organizar informações de pets (cadastro, identidade/QR offline, galeria, saúde, memorial, microchip, backup e transferência), com funcionamento principal <strong>offline</strong>, <strong>sem cadastro obrigatório em servidor nosso</strong> e <strong>sem backend próprio</strong>. Recursos avançados podem exigir o plano Premium.</p>
+
+      <h2>2. Dados locais e responsabilidade</h2>
+      <p>Os dados que você cadastrar ficam no dispositivo. Perda do aparelho, formatação, desinstalação ou falha de armazenamento podem resultar em perda de dados, salvo backup exportado por você. O QR de identidade é <strong>offline</strong> e não cria página web pública do pet.</p>
+
+      <h2>3. Plano gratuito e Premium</h2>
+      <ul>
+        <li><strong>Gratuito:</strong> uso básico com possíveis limites (ex.: número de pets) e anúncios (<strong>AdMob</strong>).</li>
+        <li><strong>Premium:</strong> benefício ligado ao entitlement de compra/assinatura via <strong>Google Play</strong> e <strong>RevenueCat</strong> (mensal, anual ou vitalício, conforme oferta vigente).</li>
+      </ul>
+      <p>Preços, renovação, cancelamento e reembolso seguem as regras da <strong>Google Play</strong>. Restaurar compras usa os mecanismos da loja/RevenueCat na mesma conta Google.</p>
+
+      <h2>4. Backup, transferência e segurança</h2>
+      <p>Backups Premium são arquivos criptografados com senha. Transferências usam pareamento e pacotes que você compartilha. Você é responsável por proteger senhas, códigos e arquivos exportados e por cumprir a lei ao tratar dados de terceiros (ex.: contatos de tutores).</p>
+
+      <h2>5. Uso aceitável</h2>
+      <p>Use o App de forma lícita, sem burlar paywalls, interferir em SDKs de billing/ads, explorar falhas de segurança ou usar o produto para fins ilícitos.</p>
+
+      <h2>6. Propriedade intelectual</h2>
+      <p>Marca, layout, textos e código do App pertencem aos respectivos titulares. Estes Termos não transferem direitos de propriedade intelectual.</p>
+
+      <h2>7. Isenção e limitação</h2>
+      <p>O App é fornecido “como está”. Na máxima extensão permitida pela lei brasileira aplicável, não nos responsabilizamos por perda de dados locais sem backup, decisões tomadas com base nas informações que você cadastrou, nem por interrupções causadas por loja, rede ou SDKs de terceiros (Play, AdMob, RevenueCat).</p>
+
+      <h2>8. Privacidade e links externos</h2>
+      <p>O tratamento de dados está descrito na <a href="../privacy/">Política de Privacidade</a>. Políticas da Google Play, AdMob e RevenueCat regem os serviços deles.</p>
+
+      <h2>9. Alterações</h2>
+      <p>Podemos atualizar estes Termos publicando nova versão nesta página. O uso continuado após a atualização constitui aceitação, quando permitido em lei.</p>
+
+      <h2>10. Contato</h2>
+      <p>Questões sobre estes Termos: <strong>Diego Couto</strong> (<a href="https://github.com/dccouto">github.com/dccouto</a>) · <a href="mailto:dccouto0107@gmail.com">dccouto0107@gmail.com</a></p>
+    </div>
+
+    <div id="panel-en" class="panel" lang="en" hidden>
+      <h1>Terms of Use</h1>
+      <p class="meta">Last updated: December 4, 2026</p>
+
+      <p>By using <strong>Pet Me</strong> (“App”), developed by <strong>Diego Couto</strong> (<a href="https://github.com/dccouto">dccouto</a>), you agree to these Terms. If you do not agree, do not use the App.</p>
+
+      <h2>1. Service description</h2>
+      <p>The App helps guardians organize pet information (profiles, offline identity/QR, gallery, health, memorial, microchip, backup, and transfer). Core features work <strong>offline</strong>, <strong>without a required account on our servers</strong>, and <strong>without a first-party backend</strong>. Advanced features may require Premium.</p>
+
+      <h2>2. Local data and responsibility</h2>
+      <p>Data you enter stays on the device. Device loss, factory reset, uninstall, or storage failure may cause data loss unless you exported a backup. The identity QR is <strong>offline</strong> and does not create a public pet web page.</p>
+
+      <h2>3. Free plan and Premium</h2>
+      <ul>
+        <li><strong>Free:</strong> basic use with possible limits (e.g. number of pets) and ads (<strong>AdMob</strong>).</li>
+        <li><strong>Premium:</strong> benefits tied to a purchase/subscription entitlement via <strong>Google Play</strong> and <strong>RevenueCat</strong> (monthly, annual, or lifetime, as offered).</li>
+      </ul>
+      <p>Pricing, renewal, cancellation, and refunds follow <strong>Google Play</strong> rules. Restore purchases uses the store/RevenueCat mechanisms on the same Google account.</p>
+
+      <h2>4. Backup, transfer, and security</h2>
+      <p>Premium backups are password-encrypted files. Transfers use pairing and packages you share. You are responsible for protecting passwords, codes, and exported files, and for complying with law when handling third-party data (e.g. guardian contacts).</p>
+
+      <h2>5. Acceptable use</h2>
+      <p>Use the App lawfully. Do not bypass paywalls, interfere with billing/ads SDKs, exploit security flaws, or use the product for unlawful purposes.</p>
+
+      <h2>6. Intellectual property</h2>
+      <p>The App’s brand, layout, text, and code belong to their respective owners. These Terms do not transfer intellectual property rights.</p>
+
+      <h2>7. Disclaimer and limitation</h2>
+      <p>The App is provided “as is.” To the maximum extent permitted by applicable Brazilian law, we are not liable for local data loss without backup, decisions based on information you entered, or interruptions caused by the store, network, or third-party SDKs (Play, AdMob, RevenueCat).</p>
+
+      <h2>8. Privacy and external links</h2>
+      <p>Data processing is described in the <a href="../privacy/">Privacy Policy</a>. Google Play, AdMob, and RevenueCat policies govern their services.</p>
+
+      <h2>9. Changes</h2>
+      <p>We may update these Terms by posting a new version on this page. Continued use after an update constitutes acceptance where permitted by law.</p>
+
+      <h2>10. Contact</h2>
+      <p>Questions about these Terms: <strong>Diego Couto</strong> (<a href="https://github.com/dccouto">github.com/dccouto</a>) · <a href="mailto:dccouto0107@gmail.com">dccouto0107@gmail.com</a></p>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var btnPt = document.getElementById("btn-pt");
+      var btnEn = document.getElementById("btn-en");
+      var panelPt = document.getElementById("panel-pt");
+      var panelEn = document.getElementById("panel-en");
+      function setLang(lang) {
+        var en = lang === "en";
+        panelPt.hidden = en;
+        panelEn.hidden = !en;
+        btnPt.setAttribute("aria-pressed", en ? "false" : "true");
+        btnEn.setAttribute("aria-pressed", en ? "true" : "false");
+        document.documentElement.lang = en ? "en" : "pt-BR";
+        try { localStorage.setItem("pet-me-docs-lang", en ? "en" : "pt"); } catch (e) {}
+      }
+      btnPt.addEventListener("click", function () { setLang("pt"); });
+      btnEn.addEventListener("click", function () { setLang("en"); });
+      var preferEn = false;
+      try { preferEn = localStorage.getItem("pet-me-docs-lang") === "en"; } catch (e) {}
+      if (!preferEn && typeof navigator !== "undefined" && navigator.language && navigator.language.toLowerCase().indexOf("pt") !== 0) {
+        preferEn = true;
+      }
+      if (preferEn && localStorage.getItem("pet-me-docs-lang") !== "pt") setLang("en");
+    })();
+  </script>
+</body>
+</html>

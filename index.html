@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pet Me — Privacidade e Termos</title>
+  <meta name="description" content="Páginas legais públicas do Pet Me: política de privacidade e termos de uso (PT/EN)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #132033;
+      --paper: #eef3f8;
+      --sea: #2a6f97;
+      --mist: #5a6f86;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Source Sans 3", system-ui, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(800px 420px at 90% -10%, rgba(42, 111, 151, 0.18), transparent 55%),
+        radial-gradient(620px 380px at -10% 30%, rgba(196, 150, 90, 0.16), transparent 50%),
+        linear-gradient(180deg, #f8fafc 0%, var(--paper) 45%, #e6edf4 100%);
+      line-height: 1.55;
+      min-height: 100svh;
+    }
+    .wrap { width: min(720px, 92vw); margin: 0 auto; padding: 4.5rem 0 3rem; }
+    .brand {
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(2.6rem, 8vw, 4.2rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 0.95;
+      margin: 0 0 0.85rem;
+      animation: rise 0.8s ease-out both;
+    }
+    .lede {
+      margin: 0 0 1.75rem;
+      color: var(--mist);
+      max-width: 36ch;
+      font-size: 1.08rem;
+      animation: rise 0.8s ease-out both;
+      animation-delay: 0.08s;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      animation: rise 0.8s ease-out both;
+      animation-delay: 0.16s;
+    }
+    a.btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.8rem 1.2rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    a.btn:hover { transform: translateY(-2px); }
+    .primary { background: var(--sea); color: #fff; }
+    .ghost { background: transparent; color: var(--ink); border: 1px solid rgba(19, 32, 51, 0.2); }
+    footer {
+      margin-top: 3.5rem;
+      color: var(--mist);
+      font-size: 0.92rem;
+      animation: rise 0.8s ease-out both;
+      animation-delay: 0.24s;
+    }
+    footer a { color: var(--sea); }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="brand">Pet Me</h1>
+    <p class="lede">Políticas públicas do app offline-first para tutores. Sem backend próprio; dados no dispositivo.</p>
+    <div class="links">
+      <a class="btn primary" href="privacy/">Política de privacidade</a>
+      <a class="btn ghost" href="terms/">Termos de uso</a>
+    </div>
+    <footer>
+      <p>Diego Couto · <a href="https://github.com/dccouto">dccouto</a> · <a href="mailto:dccouto0107@gmail.com">contato</a></p>
+      <p>Privacy / Terms · PT &amp; EN</p>
+    </footer>
+  </main>
+</body>
+</html>
